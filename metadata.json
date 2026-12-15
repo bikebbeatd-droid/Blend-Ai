@@ -1,0 +1,8 @@
+{
+  "name": "3D AI Studio – Ultimate Blender Web",
+  "description": "Professional browser-based 3D modeling, sculpting, animation, rendering, and AI 3D creation platform for desktop and mobile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
